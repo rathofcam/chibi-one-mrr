@@ -1,0 +1,4 @@
+Chibi One MR Alpha 2.0
+Upload every file in this folder to the root of a public GitHub Pages repository. Open the HTTPS site in Quest Browser, choose Enter MR or Enter VR. Desktop/iPad preview supports buttons. In headset use trigger on floating menu or pet, grip near pet or props to move them. Voice recognition is optional and browser-dependent; Call Chibi is the fallback. Clear a safe floor area; no furniture detection or real occlusion. Floor shadow is simulated. Saved needs and memories are local to browser, offline catch-up capped at one hour. Lap is a simulated placement, not body tracking. Original image backgrounds may remain visible. No physical headset testing performed. Internet needed for Three.js CDN. 
+
+Alpha 2.1: litter capacity 5; Clean empties it and clears floor messes; Break box disables it; Repair box restores it without emptying it. Saved locally under the existing chibi2 key.
